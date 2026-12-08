@@ -4,16 +4,11 @@ Introduction
 This project is an Emscripten port of GLFW written in C++ for the web/wasm platform.
 The currently supported GLFW API is 3.5.1.
 
-[![emscripten - TBD](https://img.shields.io/badge/emscripten-TBD-blue)](https://emscripten.org)
+[![emscripten - 7.0.1](https://img.shields.io/badge/emscripten-7.0.1-blue)](https://emscripten.org)
 [![contrib.glfw3 - 3.5.1.20261109](https://img.shields.io/badge/contrib.glfw3-3.5.1.20261109-blue)](https://github.com/pongasoft/emscripten-glfw/releases/latest)
 [![GLFW - 3.5.1](https://img.shields.io/badge/GLFW-3.5.1-blue)](https://www.glfw.org/)
 [![License](https://img.shields.io/badge/License-Apache%20License%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 ![Compiles](https://github.com/pongasoft/emscripten-glfw/actions/workflows/main.yml/badge.svg)
-
-[![emscripten - 7.0.0](https://img.shields.io/badge/emscripten-7.0.0-blue)](https://emscripten.org)
-[![contrib.glfw3 - 3.5.1.20261104](https://img.shields.io/badge/contrib.glfw3-3.5.1.20261104-blue)](https://github.com/pongasoft/emscripten-glfw/releases/latest)
-[![GLFW - 3.5.1](https://img.shields.io/badge/GLFW-3.5.1-blue)](https://www.glfw.org/)
-[![License](https://img.shields.io/badge/License-Apache%20License%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
 Goal
 ----
@@ -218,7 +213,7 @@ emcc --use-port=contrib.glfw3:disableWarning=true:disableMultiWindow=true main.c
 > #### Note about availability in Emscripten
 > | Emscripten | this port      |
 > |------------|----------------|
-> | TBD        | 3.5.1.20261109 |
+> | 7.0.1      | 3.5.1.20261109 |
 > | 7.0.0      | 3.5.1.20261104 |
 > | 7.0.0      | 3.5.1.20261028 |
 > | 6.0.7      | 3.5.1.20260809 |
@@ -260,7 +255,7 @@ Check the [Building](docs/Building.md) page for details on how to build this pro
 
 Release Notes
 -------------
-#### 3.5.1.20261109 - 2026-11-09 | Emscripten TBD
+#### 3.5.1.20261109 - 2026-11-09 | Emscripten 7.0.1
 
 - Added optional `windowFeatures` argument to `emscripten::glfw3::OpenURL` with a default of `"noopener"` for 
   security reasons. See [GH#34](https://github.com/pongasoft/emscripten-glfw/issues/34) for details.
